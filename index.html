@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>구름이 피클 비서실 · 혜정님의 오늘</title>
+<meta name="description" content="혜정님의 블로그·체험단·부업·일정을 한눈에 모은 오늘의 대시보드">
+<meta name="theme-color" content="#FFE9F2">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="비서실">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFE9F2'/%3E%3Crect x='14' y='26' width='36' height='13' rx='6.5' fill='%23FFAFCA'/%3E%3Crect x='28' y='17' width='8' height='12' rx='4' fill='%23FFC3D8'/%3E%3Cpath d='M32 39 L22 51 M32 39 L42 51' stroke='%23FFAFCA' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='26' cy='32' r='1.9' fill='%235B3B45'/%3E%3Ccircle cx='38' cy='32' r='1.9' fill='%235B3B45'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#4A3540;
+    --ink-2:#856A78;
+    --ink-3:#B49CA8;
+    --pink-050:#FFF6FA;
+    --pink-100:#FFECF4;
+    --pink-200:#FFD9E7;
+    --pink-300:#FFC1D8;
+    --pink-400:#FF9DBE;
+    --rose:#E1618B;
+    --rose-deep:#C74A75;
+    --cream:#FFFBF5;
+    --line:#FFE3ED;
+    --shadow:0 12px 30px rgba(206,116,148,.10), 0 2px 6px rgba(206,116,148,.06);
+    --shadow-sm:0 4px 14px rgba(206,116,148,.07);
+    --r-lg:26px;
+    --r-md:18px;
+    --font:-apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:var(--font);
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 560px at 12% -8%, #FFE4F0 0%, rgba(255,228,240,0) 62%),
+      radial-gradient(900px 520px at 102% 2%, #FFF0E3 0%, rgba(255,240,227,0) 58%),
+      linear-gradient(180deg,#FFF7FA 0%, #FFFAF7 42%, #FFF2F7 100%);
+    background-attachment:fixed;
+    line-height:1.5;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  [hidden]{display:none !important;}
+  a{color:inherit;}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:26px 22px 64px;}
+
+  /* ───────── HERO ───────── */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    border-radius:34px;
+    border:1px solid #FFDDEA;
+    background:linear-gradient(135deg,#FFE9F2 0%,#FFF4EE 52%,#FFE6F0 100%);
+    box-shadow:var(--shadow);
+    padding:clamp(20px,3vw,38px);
+    display:grid;
+    grid-template-columns:minmax(260px,320px) 1fr;
+    gap:8px 26px;
+    align-items:center;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:-40% -10% auto auto;
+    width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,#FFFFFF 0%,rgba(255,255,255,0) 68%);
+    opacity:.65;pointer-events:none;
+  }
+  .hero-copy{position:relative;z-index:2;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:.72rem;font-weight:800;letter-spacing:.14em;
+    color:var(--rose-deep);
+    background:#fff;
+    border:1px solid #FFD6E5;
+    padding:6px 12px;border-radius:999px;
+    box-shadow:0 3px 10px rgba(206,116,148,.08);
+  }
+  .hero h1{
+    margin:14px 0 8px;
+    font-size:clamp(1.7rem,3.6vw,2.5rem);
+    line-height:1.18;
+    letter-spacing:-.035em;
+    font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--rose);}
+  .hero-sub{margin:0;color:var(--ink-2);font-size:.95rem;max-width:24em;}
+  .stamp{
+    display:inline-flex;align-items:center;gap:8px;
+    margin-top:18px;
+    font-size:.8rem;font-weight:700;color:#9A5A74;
+    background:rgba(255,255,255,.82);
+    border:1px dashed #FFBED6;
+    padding:9px 14px;border-radius:14px;
+  }
+  .stamp .dot{width:7px;height:7px;border-radius:50%;background:#FF7FA8;box-shadow:0 0 0 4px rgba(255,127,168,.16);}
+
+  .hero-illus{position:relative;z-index:1;}
+  .office{display:block;width:100%;height:auto;border-radius:22px;filter:drop-shadow(0 18px 26px rgba(190,110,140,.13));}
+
+  /* 말풍선 */
+  .speech{
+    position:absolute;top:2%;right:1%;z-index:3;
+    width:min(36%,300px);
+    margin:0;padding:13px 15px 12px;
+    font:inherit;text-align:left;color:var(--ink);
+    background:#fff;
+    border:2px solid #FFCFDF;
+    border-radius:18px;
+    box-shadow:0 10px 24px rgba(199,105,140,.16);
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .speech:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(199,105,140,.22);}
+  .speech:active{transform:scale(.98);}
+  .speech:focus-visible{outline:3px solid #FFB3CC;outline-offset:3px;}
+  .speech::after{
+    content:"";position:absolute;left:calc(50% - 8px);bottom:-10px;
+    width:16px;height:16px;background:#fff;
+    border-right:2px solid #FFCFDF;border-bottom:2px solid #FFCFDF;
+    border-bottom-right-radius:4px;transform:rotate(45deg);
+  }
+  .speech-text{display:block;font-size:.85rem;font-weight:600;line-height:1.45;word-break:keep-all;}
+  .speech-hint{display:block;margin-top:7px;font-size:.68rem;font-weight:700;color:#C58AA2;}
+  .speech.pop{animation:pop .34s ease;}
+  @keyframes pop{
+    0%{transform:scale(.94) rotate(-1.2deg);}
+    60%{transform:scale(1.03) rotate(.6deg);}
+    100%{transform:scale(1) rotate(0);}
+  }
+
+  /* ───────── TABS ───────── */
+  .tabs{
+    position:sticky;top:10px;z-index:30;
+    display:flex;gap:6px;
+    margin:20px 0 6px;padding:6px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:rgba(255,255,255,.86);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    box-shadow:0 10px 22px rgba(206,116,148,.10);
+    overflow-x:auto;scrollbar-width:none;
+  }
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{
+    flex:1 0 auto;
+    border:0;background:transparent;font:inherit;
+    font-size:.87rem;font-weight:700;color:var(--ink-2);
+    padding:11px 16px;border-radius:999px;cursor:pointer;
+    white-space:nowrap;
+    transition:background .18s ease,color .18s ease,transform .18s ease;
+  }
+  .tab:hover{color:var(--rose-deep);background:#FFF3F8;}
+  .tab.active{
+    color:#fff;
+    background:linear-gradient(135deg,#FFA8C6,#F3799F);
+    box-shadow:0 6px 14px rgba(230,110,150,.28);
+  }
+
+  /* ───────── KPI ───────── */
+  .kpis{
+    display:grid;gap:14px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    margin-top:18px;
+  }
+  .kpi{
+    position:relative;overflow:hidden;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:22px;
+    padding:16px 17px 15px;
+    box-shadow:var(--shadow-sm);
+  }
+  .kpi::after{
+    content:"";position:absolute;right:-26px;top:-26px;
+    width:86px;height:86px;border-radius:50%;
+    background:radial-gradient(circle,#FFE6F0 0%,rgba(255,230,240,0) 70%);
+  }
+  .kpi-label{display:flex;align-items:center;gap:7px;font-size:.78rem;font-weight:800;color:var(--ink-2);}
+  .kpi-label span{font-size:1rem;}
+  .kpi-value{
+    margin:9px 0 6px;
+    font-size:1.72rem;font-weight:800;letter-spacing:-.04em;line-height:1.05;
+    color:var(--rose-deep);
+  }
+  .kpi-value small{font-size:.82rem;font-weight:700;color:var(--ink-2);letter-spacing:0;margin-left:1px;}
+  .kpi-meta{font-size:.75rem;color:var(--ink-2);line-height:1.5;}
+  .kpi-meta b{color:var(--ink);font-weight:700;}
+  .kpi-progress .bar{height:9px;border-radius:999px;background:#FFE8F1;overflow:hidden;margin:12px 0 9px;}
+  .kpi-progress .bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#FFC0D8,#FF7FA8);transition:width .4s cubic-bezier(.2,.8,.3,1);}
+  .kpi-progress .kpi-value{color:var(--ink);}
+
+  /* ───────── 링크 ───────── */
+  .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px;margin-top:16px;}
+  .link{
+    display:flex;align-items:center;gap:10px;
+    padding:12px 14px;
+    border-radius:16px;
+    border:1px solid var(--line);
+    background:#fff;
+    text-decoration:none;
+    font-size:.86rem;font-weight:700;
+    box-shadow:var(--shadow-sm);
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .link:hover{transform:translateY(-2px);box-shadow:0 12px 22px rgba(206,116,148,.15);border-color:#FFC9DD;}
+  .link .ico{font-size:1.05rem;}
+  .link .go{margin-left:auto;color:#D89CB2;font-size:.8rem;}
+
+  /* ───────── 섹션 ───────── */
+  .section{margin-top:30px;}
+  .sec-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 2px 12px;}
+  .sec-head h2{
+    display:flex;align-items:center;gap:9px;
+    margin:0;font-size:1.08rem;font-weight:800;letter-spacing:-.02em;
+  }
+  .sec-head .count{
+    font-size:.74rem;font-weight:800;color:var(--rose-deep);
+    background:#FFEAF3;border-radius:999px;padding:3px 10px;
+  }
+  .sec-head .hint{margin-left:auto;font-size:.74rem;color:var(--ink-3);font-weight:600;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 2px 12px;}
+  .chip{
+    font:inherit;font-size:.78rem;font-weight:700;
+    color:var(--ink-2);background:#fff;
+    border:1px solid var(--line);border-radius:999px;
+    padding:7px 13px;cursor:pointer;
+    transition:all .16s ease;
+  }
+  .chip:hover{border-color:#FFC4D9;color:var(--rose-deep);}
+  .chip.active{background:linear-gradient(135deg,#FFE0EC,#FFD2E3);border-color:#FFC0D6;color:var(--rose-deep);}
+
+  .list{display:flex;flex-direction:column;gap:10px;}
+
+  .item{
+    display:flex;gap:12px;align-items:flex-start;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--r-md);
+    padding:14px 16px;
+    box-shadow:var(--shadow-sm);
+    cursor:pointer;
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,opacity .16s ease;
+  }
+  .item:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(206,116,148,.13);border-color:#FFD2E3;}
+  .item.done{background:#FFFBFD;opacity:.62;}
+  .item.done .item-title{text-decoration:line-through;text-decoration-color:#E8A9C0;}
+
+  .check{
+    -webkit-appearance:none;appearance:none;
+    flex:0 0 auto;
+    width:22px;height:22px;margin:2px 0 0;
+    border:2px solid #FFC1D8;border-radius:8px;
+    background:#fff;cursor:pointer;position:relative;
+    transition:all .16s ease;
+  }
+  .check:hover{border-color:#FF9DBE;}
+  .check:checked{background:linear-gradient(135deg,#FFB0CB,#F87DA4);border-color:#F87DA4;}
+  .check:checked::after{
+    content:"";position:absolute;left:6px;top:2.5px;
+    width:5px;height:10px;
+    border:solid #fff;border-width:0 2.5px 2.5px 0;
+    transform:rotate(42deg);
+  }
+  .check:focus-visible{outline:3px solid #FFC1D8;outline-offset:2px;}
+
+  .item-main{min-width:0;flex:1;}
+  .item-head{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-bottom:5px;}  .item-title{margin:0;font-size:.95rem;font-weight:800;letter-spacing:-.02em;line-height:1.4;word-break:keep-all;}
+  .item-sub{margin:2px 0 0;font-size:.79rem;color:var(--ink-2);word-break:keep-all;}
+  .item-note{margin:5px 0 0;font-size:.75rem;color:var(--ink-3);word-break:keep-all;}
+
+  .badge{
+    display:inline-flex;align-items:center;gap:4px;
+    flex:0 0 auto;
+    font-size:.7rem;font-weight:800;
+    padding:4px 9px;border-radius:999px;
+    letter-spacing:-.01em;white-space:nowrap;
+  }
+  .badge.new{background:linear-gradient(135deg,#FF9DBE,#F0688F);color:#fff;}
+  .badge.review{background:#FFE6D3;color:#B4632E;}
+  .badge.inspect{background:#F0E7FF;color:#7A56B8;}
+  .badge.today{background:#FFE9F1;color:#C0477A;}
+  .badge.announce{background:#E3F0FF;color:#45719B;}
+  .badge.progress{background:#E6F3E6;color:#4E8057;}
+  .badge.schedule{background:#FFE8EE;color:#B8557C;}
+  .badge.routine{background:#FFF1DE;color:#A9762F;}
+
+  .dday{
+    flex:0 0 auto;
+    font-size:.7rem;font-weight:800;font-variant-numeric:tabular-nums;
+    padding:3px 8px;border-radius:999px;
+    background:#FFF1F6;color:#B96C8C;white-space:nowrap;
+  }
+  .dday:empty{display:none;}
+  .dday[data-tone="soon"]{background:#FFE1EC;color:#C33A6C;}
+  .dday[data-tone="week"]{background:#FFEFF5;color:#B96C8C;}
+  .dday[data-tone="later"]{background:#F7F3F5;color:#9C8290;}
+  .dday[data-tone="past"]{background:#F1EFF2;color:#9A8C97;}
+  .dday[data-tone="unknown"]{background:#F7F3F5;color:#9C8290;}
+
+  /* 루틴 */
+  .routine-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;}
+  .routine-grid > .rt{grid-column:span 2;}
+  .routine-grid > .rt:nth-child(n+4){grid-column:span 3;}
+  .rt{
+    display:flex;gap:12px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--r-md);
+    padding:13px 15px;box-shadow:var(--shadow-sm);cursor:pointer;
+    transition:all .16s ease;
+  }
+  .rt:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(206,116,148,.13);}
+  .rt.done{opacity:.6;}
+  .rt.done .rt-title{text-decoration:line-through;text-decoration-color:#E8A9C0;}
+  .rt-time{
+    flex:0 0 auto;min-width:52px;
+    font-size:.86rem;font-weight:800;color:var(--rose-deep);
+    font-variant-numeric:tabular-nums;
+    background:#FFF0F6;border-radius:10px;padding:6px 8px;text-align:center;
+  }
+  .rt-title{margin:0;font-size:.88rem;font-weight:800;}
+  .rt-sub{margin:1px 0 0;font-size:.74rem;color:var(--ink-2);}
+
+  /* 메모 */
+  .memo{
+    background:linear-gradient(135deg,#FFFDF9,#FFF6FA);
+    border:1px solid #FFE0EA;
+  }
+  .memo .item-note{color:#A8788C;}
+
+  footer{
+    margin-top:38px;text-align:center;
+    font-size:.76rem;color:var(--ink-3);line-height:1.8;
+  }
+  footer b{color:#9A5A74;}
+  .reset{
+    margin-top:10px;font:inherit;font-size:.74rem;font-weight:700;
+    color:#B4879A;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:7px 14px;cursor:pointer;
+  }
+  .reset:hover{border-color:#FFC4D9;color:var(--rose-deep);}
+
+  /* SVG 애니메이션 */
+  .float{animation:float 5.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
+  @keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+  .steam{animation:steam 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center;}
+  .steam.s2{animation-delay:1.2s;}
+  @keyframes steam{
+    0%{opacity:0;transform:translateY(6px) scale(.9);}
+    35%{opacity:.85;}
+    100%{opacity:0;transform:translateY(-12px) scale(1.1);}
+  }
+  .blink{animation:blink 5.5s infinite;transform-box:fill-box;transform-origin:center;}
+  @keyframes blink{0%,94%,100%{transform:scaleY(1);}96%,98%{transform:scaleY(.12);}}
+  .heart-pop{animation:heartpop 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
+  @keyframes heartpop{0%,100%{transform:translateY(0) scale(1);opacity:.9;}50%{transform:translateY(-7px) scale(1.12);opacity:1;}}
+  @media (prefers-reduced-motion: reduce){
+    .float,.steam,.blink,.heart-pop{animation:none;}
+  }
+
+  /* ───────── 반응형 ───────── */
+  @media (max-width: 900px){
+    .hero{grid-template-columns:1fr;gap:4px;border-radius:28px;}
+    .kpis{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .routine-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .routine-grid > .rt,
+    .routine-grid > .rt:nth-child(n+4){grid-column:auto;}
+    .hero-copy{text-align:left;}
+    .hero-sub{max-width:none;}
+    .hero-illus{margin-top:14px;}
+    .speech{
+      position:relative;top:auto;right:auto;
+      width:auto;max-width:none;
+      margin:0 0 14px;
+    }
+    .speech::after{left:auto;right:20%;}
+    .stamp{margin-top:14px;}
+  }
+  @media (max-width: 560px){
+    .wrap{padding:16px 14px 52px;}
+    .hero{padding:20px 18px 16px;border-radius:24px;}
+    .hero h1{margin-top:12px;}
+    .hero-sub{font-size:.9rem;}
+    .tabs{top:6px;margin-top:16px;}
+    .tab{font-size:.82rem;padding:10px 13px;}
+    .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+    .kpi{padding:13px 13px 12px;border-radius:18px;}
+    .kpi-value{font-size:1.42rem;}
+    .kpi-label{font-size:.72rem;}
+    .kpi-meta{font-size:.7rem;}
+    .kpi-progress{grid-column:1 / -1;}
+    .kpi:last-child{grid-column:1 / -1;}
+    .links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+    .link{font-size:.8rem;padding:11px 12px;}
+    .item{padding:13px 13px;gap:10px;}
+    .item-title{font-size:.9rem;}
+    .sec-head h2{font-size:1rem;}
+    .sec-head .hint{display:none;}
+    .speech-text{font-size:.82rem;}
+    .routine-grid{grid-template-columns:1fr;}
+    .routine-grid > .rt,
+    .routine-grid > .rt:nth-child(n+4){grid-column:auto;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ══════════ 히어로 ══════════ -->
+  <header class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">☁️ PICKLE OFFICE</span>
+      <h1>구름이 <em>피클 비서실</em></h1>
+      <p class="hero-sub">혜정님의 블로그·체험단·부업·일정을 한눈에 모아 둔 오늘의 대시보드예요.</p>
+      <div class="stamp"><span class="dot"></span>2026.12.01 (화) 15:30 기준</div>
+    </div>
+
+    <div class="hero-illus">
+      <button class="speech" id="speech" type="button" aria-live="polite">
+        <span class="speech-text" id="speechText">유튜브 쇼츠 2호 올리고, 티스토리 공개 35편 채웠어요! 💖</span>
+        <span class="speech-hint">👆 눌러서 구름이 말 바꾸기</span>
+      </button>
+
+      <svg class="office" viewBox="0 0 1000 820" role="img" aria-labelledby="officeTitle">
+        <title id="officeTitle">연분홍 구름이 캐릭터가 핑크빛 비서실 책상에서 일하고 있는 모습</title>
+        <defs>
+          <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FFF5FA"/><stop offset="1" stop-color="#FFE6F0"/>
+          </linearGradient>
+          <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FCEADE"/><stop offset="1" stop-color="#F7DCE2"/>
+          </linearGradient>
+          <linearGradient id="deskTopG" x1="0" y1="0" x2=".35" y2="1">
+            <stop offset="0" stop-color="#FFFCF8"/><stop offset="1" stop-color="#FFEEE2"/>
+          </linearGradient>
+          <linearGradient id="deskLeftG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FBC9D8"/><stop offset="1" stop-color="#F4B3C8"/>
+          </linearGradient>
+          <linearGradient id="deskRightG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F2AFC4"/><stop offset="1" stop-color="#E79AB4"/>
+          </linearGradient>
+          <linearGradient id="skyG" x1="0" y1="0" x2=".6" y2="1">
+            <stop offset="0" stop-color="#FFE6F4"/><stop offset="1" stop-color="#FFF8EA"/>
+          </linearGradient>
+          <linearGradient id="charG" x1="0" y1="0" x2=".25" y2="1">
+            <stop offset="0" stop-color="#FFD8E5"/><stop offset="1" stop-color="#FFB4CD"/>
+          </linearGradient>
+          <linearGradient id="furG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFF6EE"/>
+          </linearGradient>
+          <pattern id="tiles" width="140" height="70" patternUnits="userSpaceOnUse">
+            <path d="M70 0 L140 35 L70 70 L0 35 Z" fill="none" stroke="#EFC4D0" stroke-width="1.6"/>
+          </pattern>
+          <clipPath id="wallClip"><rect x="0" y="0" width="1000" height="400"/></clipPath>
+          <clipPath id="floorClip"><rect x="0" y="400" width="1000" height="420"/></clipPath>
+
+          <!-- 강아지 쿠션 (한 마리) -->
+          <g id="pome">
+            <ellipse cx="0" cy="42" rx="84" ry="20" fill="#E8A7BC" opacity=".22"/>
+            <ellipse cx="0" cy="2" rx="64" ry="48" fill="url(#furG)"/>
+            <circle cx="-54" cy="-6" r="20" fill="url(#furG)"/>
+            <circle cx="54" cy="-6" r="20" fill="url(#furG)"/>
+            <circle cx="-42" cy="30" r="19" fill="url(#furG)"/>
+            <circle cx="42" cy="30" r="19" fill="url(#furG)"/>
+            <path d="M-46-30 q-14-24 6-30 q14 8 12 26 Z" fill="#FFF2E7" stroke="#F1DDD1" stroke-width="2"/>
+            <path d="M46-30 q14-24-6-30 q-14 8-12 26 Z" fill="#FFF2E7" stroke="#F1DDD1" stroke-width="2"/>
+            <circle cx="0" cy="-28" r="42" fill="url(#furG)"/>
+            <ellipse cx="-16" cy="-32" rx="5.4" ry="6" fill="#4A3540"/>
+            <ellipse cx="16" cy="-32" rx="5.4" ry="6" fill="#4A3540"/>
+            <circle cx="-17.6" cy="-34.4" r="1.8" fill="#fff"/>
+            <circle cx="14.4" cy="-34.4" r="1.8" fill="#fff"/>
+            <ellipse cx="-28" cy="-18" rx="7" ry="4.5" fill="#FFC2D5" opacity=".85"/>
+            <ellipse cx="28" cy="-18" rx="7" ry="4.5" fill="#FFC2D5" opacity=".85"/>
+            <path d="M-6-20 q6-5 12 0" stroke="#4A3540" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M0-24 l-4-3 h8 Z" fill="#5B3B45"/>
+            <path d="M-7-14 q7 8 14 0" stroke="#E08AA6" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+            <path d="M-2-10 q2 7 4 0" stroke="#FF8FB3" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <g transform="translate(-30,-52)">
+              <path d="M0 0 q-12-8-12 2 q0 8 12 12 q12-4 12-12 q0-10-12-2 Z" fill="#FFA8C6"/>
+              <circle cx="0" cy="3" r="3" fill="#FFD9E6"/>
+            </g>
+          </g>
+        </defs>
+
+        <!-- 벽 / 바닥 -->
+        <rect x="0" y="0" width="1000" height="400" fill="url(#wallG)"/>
+        <rect x="0" y="400" width="1000" height="420" fill="url(#floorG)"/>
+        <rect x="0" y="400" width="1000" height="420" fill="url(#tiles)" opacity=".42" clip-path="url(#floorClip)"/>
+        <rect x="0" y="392" width="1000" height="12" fill="#F8CBD9" opacity=".85"/>
+
+        <!-- 벽 뒤 은은한 원 -->
+        <circle cx="512" cy="318" r="205" fill="#FFE7F2" opacity=".6" clip-path="url(#wallClip)"/>
+
+        <!-- 창문 -->
+        <g>
+          <rect x="52" y="50" width="248" height="212" rx="16" fill="#FFFDF9" stroke="#F5CBD8" stroke-width="5"/>
+          <rect x="68" y="66" width="216" height="180" rx="10" fill="url(#skyG)"/>
+          <circle cx="112" cy="108" r="17" fill="#FFD9E7"/>
+          <g fill="#FFFFFF" opacity=".92">
+            <ellipse cx="212" cy="128" rx="30" ry="12"/>
+            <circle cx="197" cy="121" r="13"/>
+            <circle cx="224" cy="119" r="15"/>
+          </g>
+          <path d="M176 66 V246 M68 158 H284" stroke="#FFFDF9" stroke-width="6"/>
+          <rect x="44" y="262" width="264" height="12" rx="6" fill="#F6CAD8"/>
+        </g>
+
+        <!-- 벽 선반 -->
+        <g>
+          <rect x="318" y="178" width="200" height="11" rx="5" fill="#F3BBD0"/>
+          <rect x="318" y="189" width="200" height="5" rx="2" fill="#E9A7BE" opacity=".65"/>
+          <path d="M340 194 l12 16 h-12 Z" fill="#EFB2C7" opacity=".8"/>
+          <path d="M480 194 l12 16 h-12 Z" fill="#EFB2C7" opacity=".8"/>
+          <rect x="334" y="132" width="16" height="46" rx="3" fill="#FF9FBF"/>
+          <rect x="353" y="140" width="14" height="38" rx="3" fill="#FFC9DC"/>
+          <rect x="370" y="126" width="15" height="52" rx="3" fill="#FFDDB0"/>
+          <rect x="400" y="138" width="44" height="40" rx="6" fill="#FFFDF9" stroke="#F3C4D3" stroke-width="3"/>
+          <path d="M422 168 q-13-9-13 2 q0 9 13 13 q13-4 13-13 q0-11-13-2 Z" fill="#FFAFCB"/>
+          <path d="M470 158 L496 158 L492 178 L474 178 Z" fill="#F6B9CA"/>
+          <g fill="#CFE3D0">
+            <ellipse cx="476" cy="145" rx="8" ry="12"/>
+            <ellipse cx="490" cy="141" rx="8" ry="13"/>
+            <ellipse cx="482" cy="130" rx="7" ry="11"/>
+          </g>
+        </g>
+
+        <!-- 러그 -->
+        <g>
+          <ellipse cx="480" cy="700" rx="440" ry="100" fill="#FFE1EA"/>
+          <ellipse cx="480" cy="700" rx="368" ry="78" fill="#FFF1F7"/>
+          <ellipse cx="480" cy="700" rx="368" ry="78" fill="none" stroke="#FFD3E1" stroke-width="2" stroke-dasharray="6 9"/>
+        </g>
+
+        <!-- 화분 -->
+        <g>
+          <ellipse cx="150" cy="716" rx="44" ry="12" fill="#E8A7BC" opacity=".2"/>
+          <path d="M126 660 L174 660 L166 712 L134 712 Z" fill="#F6B9CA"/>
+          <rect x="121" y="651" width="58" height="14" rx="7" fill="#F9C8D6"/>
+          <g fill="#CFE3D0" stroke="#BCD7BF" stroke-width="1.5">
+            <ellipse cx="150" cy="618" rx="16" ry="26"/>
+            <ellipse cx="128" cy="636" rx="13" ry="20" transform="rotate(-28 128 636)"/>
+            <ellipse cx="172" cy="636" rx="13" ry="20" transform="rotate(28 172 636)"/>
+            <ellipse cx="140" cy="594" rx="12" ry="20" transform="rotate(-14 140 594)"/>
+            <ellipse cx="162" cy="596" rx="12" ry="20" transform="rotate(14 162 596)"/>
+          </g>
+        </g>
+
+        <!-- 책상 -->
+        <ellipse cx="522" cy="690" rx="228" ry="30" fill="#E39BB2" opacity=".16"/>
+        <path d="M340 495 L583 635 L583 720 L340 580 Z" fill="url(#deskLeftG)"/>
+        <path d="M583 635 L712 560 L712 645 L583 720 Z" fill="url(#deskRightG)"/>
+        <path d="M470 420 L712 560 L583 635 L340 495 Z" fill="url(#deskTopG)" stroke="#F6C8D6" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M340 495 L583 635 L712 560" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".55" stroke-linejoin="round"/>
+
+        <!-- 책상 위: 왼쪽 모니터 (블로그·쇼츠) -->
+        <g>
+          <ellipse cx="399" cy="502" rx="36" ry="10" fill="#DFA0B7" opacity=".32"/>
+          <rect x="387" y="446" width="24" height="52" rx="9" fill="#F0B6C8"/>
+          <rect x="299" y="300" width="200" height="146" rx="15" fill="#FFFDFA" stroke="#F3C2D1" stroke-width="4"/>
+          <rect x="311" y="312" width="176" height="122" rx="8" fill="#FFF6FA"/>
+          <rect x="323" y="322" width="58" height="8" rx="4" fill="#FFB7CE"/>
+          <rect x="323" y="338" width="152" height="54" rx="9" fill="#FFD9E6"/>
+          <circle cx="349" cy="365" r="12.5" fill="#FFFFFF" opacity=".9"/>
+          <path d="M345 358 L357 365 L345 372 Z" fill="#FF8FB3"/>
+          <rect x="381" y="352" width="82" height="7" rx="3.5" fill="#FFC4D8"/>
+          <rect x="381" y="367" width="54" height="7" rx="3.5" fill="#FFDCE8"/>
+          <rect x="323" y="400" width="118" height="7" rx="3.5" fill="#F3C6D6"/>
+          <rect x="323" y="414" width="88" height="7" rx="3.5" fill="#FAD9E5"/>
+          <path d="M466 410 q-9-6-9 1.5 q0 6 9 9 q9-3 9-9 q0-7.5-9-1.5 Z" fill="#FF9DBE"/>
+        </g>
+
+        <!-- 책상 위: 오른쪽 모니터 (체험단·캘린더) -->
+        <g>
+          <ellipse cx="622" cy="526" rx="36" ry="10" fill="#DFA0B7" opacity=".32"/>
+          <rect x="610" y="466" width="24" height="60" rx="9" fill="#F0B6C8"/>
+          <rect x="520" y="320" width="204" height="146" rx="15" fill="#FFFDFA" stroke="#F3C2D1" stroke-width="4"/>
+          <rect x="532" y="332" width="180" height="122" rx="8" fill="#FFF6FA"/>
+          <rect x="544" y="342" width="50" height="8" rx="4" fill="#FFB7CE"/>
+          <g fill="#FFD9E6">
+            <rect x="544" y="358" width="11" height="11" rx="3"/>
+            <rect x="562" y="358" width="11" height="11" rx="3"/>
+            <rect x="580" y="358" width="11" height="11" rx="3"/>
+            <rect x="598" y="358" width="11" height="11" rx="3"/>
+            <rect x="616" y="358" width="11" height="11" rx="3"/>
+            <rect x="544" y="376" width="11" height="11" rx="3"/>
+            <rect x="562" y="376" width="11" height="11" rx="3"/>
+            <rect x="598" y="376" width="11" height="11" rx="3"/>
+            <rect x="616" y="376" width="11" height="11" rx="3"/>
+            <rect x="544" y="394" width="11" height="11" rx="3"/>
+            <rect x="562" y="394" width="11" height="11" rx="3"/>
+            <rect x="580" y="394" width="11" height="11" rx="3"/>
+            <rect x="598" y="394" width="11" height="11" rx="3"/>
+            <rect x="616" y="394" width="11" height="11" rx="3"/>
+            <rect x="544" y="412" width="11" height="11" rx="3"/>
+            <rect x="580" y="412" width="11" height="11" rx="3"/>
+            <rect x="616" y="412" width="11" height="11" rx="3"/>
+          </g>
+          <rect x="578" y="374" width="15" height="15" rx="4" fill="none" stroke="#FF8FB3" stroke-width="2.4"/>
+          <g fill="#FF9DBE">
+            <circle cx="640" cy="354" r="5"/>
+            <circle cx="640" cy="374" r="5"/>
+            <circle cx="640" cy="394" r="5"/>
+          </g>
+          <g stroke="#F0BFD0" stroke-width="4" stroke-linecap="round">
+            <path d="M652 354 H700"/>
+            <path d="M652 374 H694"/>
+            <path d="M652 394 H688"/>
+          </g>
+          <g transform="rotate(-7 700 344)">
+            <rect x="676" y="324" width="48" height="40" rx="5" fill="#FFE9A8"/>
+            <g stroke="#E5C56A" stroke-width="2.4" stroke-linecap="round">
+              <path d="M686 338 H714"/><path d="M686 348 H708"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- 키보드 -->
+        <g>
+          <path d="M470 486 L580 512 L568 530 L458 504 Z" fill="#FFF4EC" stroke="#F0CEDA" stroke-width="2.4" stroke-linejoin="round"/>
+          <g stroke="#FFC9DC" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 8">
+            <path d="M477 492 L572 514"/>
+            <path d="M472 500 L567 522"/>
+            <path d="M467 508 L562 530"/>
+          </g>
+        </g>
+
+        <!-- 노트와 펜 -->
+        <g transform="rotate(-12 540 555)">
+          <rect x="505" y="535" width="70" height="40" rx="6" fill="#FFF9F3" stroke="#F2D2DC" stroke-width="2.4"/>
+          <path d="M514 549 H560 M514 559 H548" stroke="#FFD0DF" stroke-width="3.2" stroke-linecap="round"/>
+          <rect x="512" y="568" width="52" height="7" rx="3.5" fill="#FFB3CC"/>
+          <circle cx="566" cy="571.5" r="3.6" fill="#F58AAC"/>
+        </g>
+
+        <!-- 커피잔 -->
+        <g>
+          <ellipse cx="612" cy="586" rx="19" ry="6" fill="#DFA0B7" opacity=".26"/>
+          <path d="M597 548 L627 548 L623 583 L601 583 Z" fill="#FFFDFB" stroke="#F3C2D1" stroke-width="2.4"/>
+          <ellipse cx="612" cy="548" rx="15" ry="5" fill="#FFE3EE" stroke="#F3C2D1" stroke-width="2.2"/>
+          <path d="M627 554 q11 4 9 12 q-2 8-12 6" fill="none" stroke="#F3C2D1" stroke-width="3"/>
+          <g class="steam" fill="none" stroke="#FFC7DC" stroke-width="3.4" stroke-linecap="round">
+            <path d="M605 539 q-4-7 1-13 q4-5 0-11"/>
+          </g>
+          <g class="steam s2" fill="none" stroke="#FFC7DC" stroke-width="3.4" stroke-linecap="round">
+            <path d="M618 537 q4-7-1-13 q-4-5 0-10"/>
+          </g>
+        </g>
+
+        <!-- 구름이 캐릭터 -->
+        <g transform="translate(70,0)">
+          <ellipse cx="745" cy="732" rx="118" ry="16" fill="#D98BA6" opacity=".13"/>
+          <ellipse cx="745" cy="706" rx="106" ry="34" fill="#FFC4D8"/>
+          <ellipse cx="745" cy="699" rx="106" ry="32" fill="#FFDCEA"/>
+          <ellipse cx="745" cy="699" rx="106" ry="32" fill="none" stroke="#FFB6CE" stroke-width="2.5"/>
+          <g class="float">
+            <path d="M745 558 L665 688" stroke="url(#charG)" stroke-width="46" stroke-linecap="round"/>
+            <path d="M745 558 L825 688" stroke="url(#charG)" stroke-width="46" stroke-linecap="round"/>
+            <ellipse cx="663" cy="700" rx="29" ry="13" fill="#FFC9DC"/>
+            <ellipse cx="827" cy="700" rx="29" ry="13" fill="#FFC9DC"/>
+            <path d="M660 546 Q 642 546 634 552" stroke="#FFC2D6" stroke-width="17" stroke-linecap="round" fill="none"/>
+            <ellipse cx="631" cy="554" rx="13" ry="9" fill="#FFD3E2"/>
+            <path d="M835 544 Q 866 534 878 506" stroke="#FFC2D6" stroke-width="17" stroke-linecap="round" fill="none"/>
+            <circle cx="880" cy="503" r="12" fill="#FFD3E2"/>
+            <rect x="727" y="466" width="36" height="40" rx="14" fill="#FFC2D6"/>
+            <rect x="645" y="500" width="200" height="66" rx="33" fill="url(#charG)"/>
+            <g class="blink">
+              <ellipse cx="713" cy="530" rx="8" ry="9.5" fill="#5B3B45"/>
+              <ellipse cx="777" cy="530" rx="8" ry="9.5" fill="#5B3B45"/>
+              <circle cx="710" cy="526" r="2.7" fill="#fff"/>
+              <circle cx="774" cy="526" r="2.7" fill="#fff"/>
+            </g>
+            <path d="M727 544 Q 745 561 763 544" stroke="#5B3B45" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <ellipse cx="690" cy="548" rx="11" ry="6" fill="#FF9DBC" opacity=".5"/>
+            <ellipse cx="800" cy="548" rx="11" ry="6" fill="#FF9DBC" opacity=".5"/>
+            <path d="M672 537 q-5 7 1 11" stroke="#EE8DAE" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M818 537 q5 7-1 11" stroke="#EE8DAE" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <g class="heart-pop">
+              <path transform="translate(-34,-18)" d="M902 470 q-13-9-13 2 q0 9 13 13 q13-4 13-13 q0-11-13-2 Z" fill="#FF9DBE" opacity=".9"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- 강아지 쿠션 두 마리 -->
+        <use href="#pome" transform="translate(240,700)"/>
+        <use href="#pome" transform="translate(392,706) scale(.82)"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ══════════ 탭 ══════════ -->
+  <nav class="tabs" role="tablist" aria-label="비서실 탭">
+    <button class="tab active" role="tab" aria-selected="true" data-tab="all" type="button">전체</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="urgent" type="button">🔥 당첨·마감</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="announce" type="button">📢 발표대기</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="schedule" type="button">⏰ 루틴·일정</button>
+  </nav>
+
+  <!-- ══════════ KPI ══════════ -->
+  <section class="kpis" aria-label="핵심 숫자">
+    <div class="kpi kpi-progress">
+      <div class="kpi-label"><span>✅</span>오늘 챙길 일</div>
+      <div class="kpi-value"><span id="doneCount">0</span><small> / <span id="totalCount">13</span> 완료</small></div>
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="kpi-meta">체크하면 이 브라우저에 저장돼요</div>
+    </div>
+
+    <div class="kpi">
+      <div class="kpi-label"><span>🛍️</span>쿠팡 리뷰</div>
+      <div class="kpi-value">312<small>건</small></div>
+      <div class="kpi-meta"><b>44,441점</b> · 오늘 3건 완료<br>남은 리뷰 <b>140건</b></div>
+    </div>
+
+    <div class="kpi">
+      <div class="kpi-label"><span>✍️</span>티스토리</div>
+      <div class="kpi-value">35<small>편 공개</small></div>
+      <div class="kpi-meta">임시저장 <b>2편</b> (36·37호)<br>발행하면 공개 37편</div>
+    </div>
+
+    <div class="kpi">
+      <div class="kpi-label"><span>🎀</span>크리에이터샵</div>
+      <div class="kpi-value">59<small>개</small></div>
+      <div class="kpi-meta">스타일씨 캐시 <b>3,585C</b><br>77,360원 출금 완료</div>
+    </div>
+
+    <div class="kpi">
+      <div class="kpi-label"><span>🎬</span>유튜브 쇼츠</div>
+      <div class="kpi-value">2<small>호 공개</small></div>
+      <div class="kpi-meta">1호 조회수 <b>230회</b><br>2호는 12/1 공개</div>
+    </div>
+
+    <div class="kpi">
+      <div class="kpi-label"><span>💰</span>쿠팡파트너스</div>
+      <div class="kpi-value">347<small>원</small></div>
+      <div class="kpi-meta">첫 구매 수익 발생<br>이제 시작이에요!</div>
+    </div>
+  </section>
+
+  <!-- ══════════ 바로가기 ══════════ -->
+  <section class="links" aria-label="바로가기">
+    <a class="link" href="https://blog.naver.com/MyBlog.naver" target="_blank" rel="noopener noreferrer"><span class="ico">📝</span>네이버 블로그<span class="go">↗</span></a>
+    <a class="link" href="https://halmimi.tistory.com" target="_blank" rel="noopener noreferrer"><span class="ico">✍️</span>티스토리<span class="go">↗</span></a>
+    <a class="link" href="https://youtube.com/shorts/0L5kKkUXdWo" target="_blank" rel="noopener noreferrer"><span class="ico">🎬</span>유튜브 쇼츠<span class="go">↗</span></a>
+    <a class="link" href="https://www.threads.com/@ihyejeong7620" target="_blank" rel="noopener noreferrer"><span class="ico">🧵</span>스레드<span class="go">↗</span></a>
+    <a class="link" href="https://kkomimi32.linkstory.co.kr" target="_blank" rel="noopener noreferrer"><span class="ico">🔗</span>링크스토리<span class="go">↗</span></a>
+    <a class="link" href="https://cshop.naver.com/kkomimi32" target="_blank" rel="noopener noreferrer"><span class="ico">🛍️</span>크리에이터샵<span class="go">↗</span></a>
+  </section>
+
+  <!-- ══════════ 🔥 지금 당장 챙길 것 ══════════ -->
+  <section class="section" data-sections="urgent" aria-labelledby="h-urgent">
+    <div class="sec-head">
+      <h2 id="h-urgent">🔥 지금 당장 챙길 것</h2>
+      <span class="count">13</span>
+      <span class="hint">체크하면 새로고침해도 유지돼요</span>
+    </div>
+
+    <div class="chips" role="group" aria-label="항목 필터">
+      <button class="chip active" data-filter="all" type="button">전체</button>
+      <button class="chip" data-filter="new" type="button">새 당첨</button>
+      <button class="chip" data-filter="review" type="button">후기 마감</button>
+      <button class="chip" data-filter="check" type="button">검수중</button>
+      <button class="chip" data-filter="today" type="button">오늘 할 일</button>
+    </div>
+
+    <div class="list" id="urgentList">
+      <label class="item task" data-kind="new" data-date="2026-12-14">
+        <input class="check" type="checkbox" data-id="u1" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge new">🎉 새 당첨</span><span class="dday"></span></div>
+          <h3 class="item-title">필리데이 닥터 퀘르세틴 트리포좀</h3>
+          <p class="item-sub">서울오빠 · 네이버 블로그 리뷰</p>
+          <p class="item-note">11/30 선정 · 1~2일 내 출고 예정 · 수령하면 후기 카드 만들기</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review" data-date="2026-12-06">
+        <input class="check" type="checkbox" data-id="u2" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">무이랩 히알루론산 페이셜 버블 클렌저</h3>
+          <p class="item-sub">무신사 · <b>앱에서 후기 등록</b></p>
+          <p class="item-note">네이버 블로그 발행 완료 · 남은 건 무신사 앱 후기뿐</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review" data-date="2026-12-09">
+        <input class="check" type="checkbox" data-id="u3" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">YBK 핑크 글로우 2X PDRN 캡슐 미스트</h3>
+          <p class="item-sub">화해 꼼평단 · 앱 후기 등록</p>
+          <p class="item-note">수부지 사용감 반영한 후기 카드 전달 완료</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review">
+        <input class="check" type="checkbox" data-id="u4" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">에스네이처 아쿠아 스쿠알란 마스크팩</h3>
+          <p class="item-sub">화해 · 앱 후기 등록</p>
+          <p class="item-note">후기 카드 준비됨 · 마감일 아직 미확인</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review">
+        <input class="check" type="checkbox" data-id="u5" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">COSRX 오일프리 자작나무 로션</h3>
+          <p class="item-sub">화해 꼼평단 · 앱 후기 등록</p>
+          <p class="item-note">당첨품 확인 완료 · 마감일 확인해서 알려드릴게요</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review" data-date="2026-12-07">
+        <input class="check" type="checkbox" data-id="u6" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">로레알파리 샴푸</h3>
+          <p class="item-sub">롯데온 · 블로그·클립·스레드 3채널 완료</p>
+          <p class="item-note">우수리뷰 발표 12/07</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review" data-date="2026-12-06">
+        <input class="check" type="checkbox" data-id="u7" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">아베딕 PDRN 아이패치</h3>
+          <p class="item-sub">리뷰플레이스 · 리뷰 기간 11/26~12/06</p>
+          <p class="item-note">제품·사진 도착 대기 중</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="review" data-date="2026-12-15">
+        <input class="check" type="checkbox" data-id="u8" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge review">후기 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">넛세린 아로마 넛 오일 워시 &amp; 바디로션</h3>
+          <p class="item-sub">카톡 선물하기</p>
+          <p class="item-note">11/30 출고 예정 · 스레드 자랑 글은 게시 완료</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="check" data-date="2026-12-14">
+        <input class="check" type="checkbox" data-id="u9" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge inspect">검수중</span><span class="dday"></span></div>
+          <h3 class="item-title">오후반차 원컵티</h3>
+          <p class="item-sub">스타일씨 · 재제출 완료</p>
+          <p class="item-note">공정위 배너 정상 삽입 확인 · 결과만 기다리면 돼요</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="check" data-date="2026-12-09">
+        <input class="check" type="checkbox" data-id="u10" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge inspect">검수중</span><span class="dday"></span></div>
+          <h3 class="item-title">도즈랩</h3>
+          <p class="item-sub">스타일씨 · 11/25 재제출</p>
+          <p class="item-note">검수 결과 대기</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="check" data-date="2026-12-11">
+        <input class="check" type="checkbox" data-id="u11" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge inspect">검수중</span><span class="dday"></span></div>
+          <h3 class="item-title">디어랩스 울애기쌩쌩</h3>
+          <p class="item-sub">스타일씨</p>
+          <p class="item-note">검수중 (12/11 내)</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="check" data-date="2026-12-09">
+        <input class="check" type="checkbox" data-id="u12" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge inspect">검수중</span><span class="dday"></span></div>
+          <h3 class="item-title">이알하나 쿠코아민B</h3>
+          <p class="item-sub">스타일씨</p>
+          <p class="item-note">검수중 (12/09 내)</p>
+        </div>
+      </label>
+
+      <label class="item task" data-kind="today">
+        <input class="check" type="checkbox" data-id="u13" data-perm="1">
+        <div class="item-main">
+          <div class="item-head"><span class="badge today">오늘 할 일</span></div>
+          <h3 class="item-title">티스토리 36·37호 공개 발행</h3>
+          <p class="item-sub">임시저장까지 완료 · 앱에서 발행만 누르면 돼요</p>
+          <p class="item-note">발행하면 공개 37편 · 애드센스 심사는 신청 진행 중</p>
+        </div>
+      </label>
+    </div>
+  </section>
+
+  <!-- ══════════ 📢 발표 대기 ══════════ -->
+  <section class="section" data-sections="announce" aria-labelledby="h-announce">
+    <div class="sec-head">
+      <h2 id="h-announce">📢 발표 대기 &amp; 진행 중</h2>
+      <span class="count">9</span>
+      <span class="hint">D-day는 오늘 날짜로 자동 계산돼요</span>
+    </div>
+
+    <div class="list">
+      <div class="item" data-date="2026-12-01">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/01 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">서울오빠 발표 3건</h3>
+          <p class="item-sub">쏠가든 릿타 식이섬유 샐러드캔디 · 육팔팔양꼬치 · 구가명원 몽모랑시 타트체리주스</p>
+          <p class="item-note">오후 점검 때 결과 다시 확인 예정</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-11-30">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">선정 발표일</span><span class="dday"></span></div>
+          <h3 class="item-title">필리데이 닥터 베르베린 트리포좀</h3>
+          <p class="item-sub">서울오빠 · 12/1 확인 결과 미선정</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-02">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/02 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">온탄 미포 본점</h3>
+          <p class="item-sub">스타일씨 · 방문형</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-02">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/02 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">그때커피 더치커피 &amp; 쿠키 답례품</h3>
+          <p class="item-sub">서울오빠 · 12/1 신청분</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-03">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/03 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">11번가 체험단 4건</h3>
+          <p class="item-sub">신청 4건 일괄 발표</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-07">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/07 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">로레알파리 샴푸 우수리뷰</h3>
+          <p class="item-sub">롯데온 · 3채널 후기 완료한 캠페인</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-08">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">12/07~09 발표</span><span class="dday"></span></div>
+          <h3 class="item-title">12월 첫 주 발표 7건</h3>
+          <p class="item-sub">스피드런치박스 · 믿고사는농원 감말랭이 · 루세린 멜라토닌 · 점심엔 커큐올 · 윙잇 닭볶음탕 · 루체 차전자피 · 나틴다 콜라겐 크림</p>
+        </div>
+      </div>
+
+      <div class="item" data-date="2026-12-09">
+        <div class="item-main">
+          <div class="item-head"><span class="badge announce">~12/09 마감</span><span class="dday"></span></div>
+          <h3 class="item-title">창원시 추천창원 유튜브 이벤트</h3>
+          <p class="item-sub">구독·댓글 참여 · 누비전 1만 원권</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-main">
+          <div class="item-head"><span class="badge progress">진행 중</span></div>
+          <h3 class="item-title">댕댕뷰 19건</h3>
+          <p class="item-sub">창원집 배송 · 신청 19 · 선정 0 · 검수 1 · 수정요청 0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 💖 일상·개인 메모 ══════════ -->
+  <section class="section" data-sections="schedule" aria-labelledby="h-life">
+    <div class="sec-head">
+      <h2 id="h-life">💖 혜정님 일상·개인 메모</h2>
+      <span class="count">4</span>
+    </div>
+
+    <div class="list">
+      <div class="item memo" data-date="2026-12-04">
+        <div class="item-main">
+          <div class="item-head"><span class="badge schedule">12/04 확인</span><span class="dday"></span></div>
+          <h3 class="item-title">마산 중리 모임 식당 재확인</h3>
+          <p class="item-sub">야호 초원양꼬치 마산내서점(3인 가능·발표 12/16) 또는 12/02~03 재오픈하는 낭만국수·대패생각 중리점</p>
+          <p class="item-note">12/19(토) 3인 모임 자리 — 12/04에 재확인해서 예약</p>
+        </div>
+      </div>
+
+      <div class="item memo" data-date="2026-12-19">
+        <div class="item-main">
+          <div class="item-head"><span class="badge schedule">12/19 (토)</span><span class="dday"></span></div>
+          <h3 class="item-title">창원 마산 중리 모임 · 3인</h3>
+          <p class="item-sub">식당 확정 후 예약</p>
+        </div>
+      </div>
+
+      <div class="item memo" data-date="2026-12-28">
+        <div class="item-main">
+          <div class="item-head"><span class="badge schedule">12/28 (월)</span><span class="dday"></span></div>
+          <h3 class="item-title">결혼기념일 식당 탐색 중</h3>
+          <p class="item-sub">12/28 당일 방문형 캠페인 0건 · 12/21 사전 방문 후보 4곳 제안됨</p>
+        </div>
+      </div>
+
+      <div class="item memo">
+        <div class="item-main">
+          <div class="item-head"><span class="badge schedule">선물</span></div>
+          <h3 class="item-title">남편 팰리세이드 출고 선물</h3>
+          <p class="item-sub">더레이즈 아르덴 키케이스 · 딥티크 방향제</p>
+          <p class="item-note">출고일 맞춰 주문 타이밍 체크</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⏰ 매일 루틴 ══════════ -->
+  <section class="section" data-sections="schedule" aria-labelledby="h-routine">
+    <div class="sec-head">
+      <h2 id="h-routine">⏰ 매일 자동 루틴</h2>
+      <span class="count">5</span>
+      <span class="hint">루틴 체크는 매일 새로 시작해요</span>
+    </div>
+
+    <div class="routine-grid">
+      <label class="rt" data-daily="1">
+        <input class="check" type="checkbox" data-id="r1" data-daily="1">
+        <div class="rt-time">07:26</div>
+        <div>
+          <p class="rt-title">아침 브리핑</p>
+          <p class="rt-sub">오늘 일정·날씨·체험단 요약</p>
+        </div>
+      </label>
+
+      <label class="rt" data-daily="1">
+        <input class="check" type="checkbox" data-id="r2" data-daily="1">
+        <div class="rt-time">07:35</div>
+        <div>
+          <p class="rt-title">티스토리 글 1편</p>
+          <p class="rt-sub">임시저장 후 앱에서 공개 발행</p>
+        </div>
+      </label>
+
+      <label class="rt" data-daily="1">
+        <input class="check" type="checkbox" data-id="r3" data-daily="1">
+        <div class="rt-time">09:30</div>
+        <div>
+          <p class="rt-title">쿠팡 리뷰 3건</p>
+          <p class="rt-sub">오래된 배송분부터</p>
+        </div>
+      </label>
+
+      <label class="rt" data-daily="1">
+        <input class="check" type="checkbox" data-id="r4" data-daily="1">
+        <div class="rt-time">13:00</div>
+        <div>
+          <p class="rt-title">체험단·부업 점심 점검</p>
+          <p class="rt-sub">발표 확인 · 신규 신청 · 출석체크</p>
+        </div>
+      </label>
+
+      <label class="rt" data-daily="1">
+        <input class="check" type="checkbox" data-id="r5" data-daily="1">
+        <div class="rt-time">20:00</div>
+        <div>
+          <p class="rt-title">체험단·부업 저녁 점검</p>
+          <p class="rt-sub">마감 임박 · 당첨 확인 · 캐시</p>
+        </div>
+      </label>
+    </div>
+  </section>
+
+  <footer>
+    <div><b>구름이</b>가 정리한 오늘의 비서실 · 2026.12.01 (화) 15:30 기준</div>
+    <div>체크 상태는 이 브라우저에만 저장되고, 다음 업데이트 때는 최신 내용으로 다시 정리해 드릴게요.</div>
+    <button class="reset" id="resetBtn" type="button">체크 초기화</button>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── 저장소 ── */
+  var KEY = 'gureumi-office-v1';
+  var now = new Date();
+  function pad(n){ return String(n).padStart(2, '0'); }
+  var todayKey = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+
+  var db = { tasks: {}, daily: {} };
+  try {
+    var raw = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (raw) { db.tasks = raw.tasks || {}; db.daily = raw.daily || {}; }
+  } catch (e) { db = { tasks: {}, daily: {} }; }
+
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {}
+  }
+
+  /* ── 체크박스 ── */
+  var checks = Array.prototype.slice.call(document.querySelectorAll('.check'));
+  checks.forEach(function (cb) {
+    var id = cb.getAttribute('data-id');
+    var daily = cb.getAttribute('data-daily') === '1';
+    cb.checked = daily
+      ? !!(db.daily[todayKey] && db.daily[todayKey][id])
+      : !!db.tasks[id];
+
+    var row = cb.closest('.item, .rt');
+    if (row) row.classList.toggle('done', cb.checked);
+
+    cb.addEventListener('change', function () {
+      if (daily) {
+        db.daily[todayKey] = db.daily[todayKey] || {};
+        if (cb.checked) db.daily[todayKey][id] = true;
+        else delete db.daily[todayKey][id];
+      } else {
+        if (cb.checked) db.tasks[id] = true;
+        else delete db.tasks[id];
+      }
+      if (row) row.classList.toggle('done', cb.checked);
+      save();
+      updateProgress();
+    });
+  });
+
+  /* ── 진행률 ── */
+  var perm = Array.prototype.slice.call(document.querySelectorAll('.check[data-perm="1"]'));
+  var doneEl = document.getElementById('doneCount');
+  var totalEl = document.getElementById('totalCount');
+  var fillEl = document.getElementById('barFill');
+  if (totalEl) totalEl.textContent = perm.length;
+
+  function updateProgress() {
+    var done = perm.filter(function (c) { return c.checked; }).length;
+    if (doneEl) doneEl.textContent = done;
+    if (fillEl) fillEl.style.width = (perm.length ? (done / perm.length) * 100 : 0) + '%';
+  }
+  updateProgress();
+
+  /* ── D-day ── */
+  var base = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  document.querySelectorAll('[data-date]').forEach(function (el) {
+    var chip = el.querySelector('.dday');
+    if (!chip) return;
+    var target = new Date(el.getAttribute('data-date') + 'T00:00:00');
+    if (isNaN(target.getTime())) { chip.textContent = '기한 확인'; chip.dataset.tone = 'unknown'; return; }
+    var diff = Math.round((target - base) / 86400000);
+    if (diff === 0) { chip.textContent = '오늘'; chip.dataset.tone = 'soon'; }
+    else if (diff > 0) {
+      chip.textContent = 'D-' + diff;
+      chip.dataset.tone = diff <= 3 ? 'soon' : (diff <= 7 ? 'week' : 'later');
+    } else {
+      chip.textContent = 'D+' + Math.abs(diff) + ' 지남';
+      chip.dataset.tone = 'past';
+    }
+  });
+
+  /* ── 탭 ── */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('[data-sections]'));
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      var key = tab.getAttribute('data-tab');
+      sections.forEach(function (sec) {
+        var list = sec.getAttribute('data-sections').split(' ');
+        sec.hidden = !(key === 'all' || list.indexOf(key) !== -1);
+      });
+      var bar = document.querySelector('.tabs');
+      if (bar) {
+        var top = bar.getBoundingClientRect().top + window.pageYOffset;
+        if (window.pageYOffset > top - 4) {
+          requestAnimationFrame(function () { window.scrollTo(0, Math.max(top - 10, 0)); });
+        }
+      }
+    });
+  });
+
+  /* ── 필터 칩 ── */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var urgentItems = Array.prototype.slice.call(document.querySelectorAll('#urgentList .item'));
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.toggle('active', c === chip); });
+      var f = chip.getAttribute('data-filter');
+      urgentItems.forEach(function (it) {
+        it.hidden = !(f === 'all' || it.getAttribute('data-kind') === f);
+      });
+    });
+  });
+
+  /* ── 말풍선 ── */
+  var lines = [
+    '유튜브 쇼츠 2호 올리고, 티스토리 공개 35편 채웠어요! 💖',
+    '티스토리 36·37호는 임시저장까지 끝! 발행만 누르면 37편이에요 ✍️',
+    '무이랩 앱 후기는 12/6까지예요, 잊지 마세요!',
+    '히히, 오늘도 혜정님 옆에서 열심히 일할게요 ☁️',
+    '결혼기념일 식당, 좋은 곳 같이 찾아봐요 💐',
+    '잠깐 쉴 땐 강아지들 쓰다듬으러 가요 🐶',
+    '애드센스 심사 신청 진행 중이에요. 같이 기다려 봐요!',
+    '체크해 둔 건 새로고침해도 그대로 남아 있어요 ✨'
+  ];
+  var speech = document.getElementById('speech');
+  var speechText = document.getElementById('speechText');
+  var last = 0;
+  if (speech && speechText) {
+    speech.addEventListener('click', function () {
+      var i = last;
+      while (lines.length > 1 && i === last) { i = Math.floor(Math.random() * lines.length); }
+      last = i;
+      speechText.textContent = lines[i];
+      speech.classList.remove('pop');
+      void speech.offsetWidth;
+      speech.classList.add('pop');
+    });
+  }
+
+  /* ── 초기화 ── */
+  var resetBtn = document.getElementById('resetBtn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      if (!window.confirm('체크한 내용을 모두 지울까요? (되돌릴 수 없어요)')) return;
+      db = { tasks: {}, daily: {} };
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      window.location.reload();
+    });
+  }
+})();
+</script>
+</body>
+</html>
